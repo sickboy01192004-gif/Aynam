@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">محمود ألماني</string>
+    <string name="app_subtitle">Mahmoud German</string>
+
+    <!-- Navigation -->
+    <string name="nav_flashcards">البطاقات</string>
+    <string name="nav_quiz">كويز</string>
+    <string name="nav_articles">الأدوات</string>
+    <string name="nav_tests">الاختبارات</string>
+    <string name="nav_list">القائمة</string>
+
+    <!-- Common -->
+    <string name="action_speak">استمع للنطق</string>
+    <string name="action_speak_sentence">استمع للمثال</string>
+    <string name="action_next">التالي</string>
+    <string name="action_previous">السابق</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_reset">إعادة ضبط</string>
+    <string name="action_start">ابدأ الآن</string>
+    <string name="action_flip_hint">اضغط على البطاقة لإظهار المعنى</string>
+    <string name="tts_unavailable">خدمة النطق الألماني غير متاحة على هذا الجهاز حالياً</string>
+
+    <!-- Flashcards -->
+    <string name="flashcards_greeting">أهلاً بك في رحلة الألمانية</string>
+    <string name="flashcards_mastered_count">%1$d / %2$d محفوظة</string>
+    <string name="flashcards_streak_label">%1$d سلسلة</string>
+    <string name="flashcards_mark_known">حفظتها</string>
+    <string name="flashcards_mark_review">مراجعة</string>
+    <string name="flashcards_filter_all">الكل</string>
+    <string name="flashcards_filter_illustrated">المصوّرة (6)</string>
+    <string name="flashcards_filter_review">للمراجعة</string>
+    <string name="flashcards_plural_label">الجمع:</string>
+    <string name="flashcards_example_label">مثال:</string>
+    <string name="flashcards_show_article">إظهار الأداة</string>
+    <string name="flashcards_hide_article">إخفاء الأداة</string>
+    <string name="flashcards_empty_review_title">أحسنت! لا توجد كلمات للمراجعة</string>
+    <string name="flashcards_empty_review_body">كل الكلمات في هذه القائمة محفوظة بالفعل. استكشف بقية البطاقات أو ابدأ كويز سريع.</string>
+
+    <!-- Quick Quiz -->
+    <string name="quiz_title">كويز سريع</string>
+    <string name="quiz_subtitle">اختبر ذاكرتك في ثوانٍ</string>
+    <string name="quiz_mode_de_ar">ألماني ← عربي</string>
+    <string name="quiz_mode_ar_de">عربي ← ألماني</string>
+    <string name="quiz_question_progress">سؤال %1$d من %2$d</string>
+    <string name="quiz_correct_feedback">إجابة رائعة!</string>
+    <string name="quiz_wrong_feedback">الإجابة الصحيحة هي:</string>
+    <string name="quiz_complete_title">انتهى الكويز!</string>
+    <string name="quiz_best_score">أفضل نتيجة: %1$d%%</string>
+    <string name="quiz_restart">كويز جديد</string>
+
+    <!-- Articles Trainer -->
+    <string name="articles_title">مدرّب الأدوات</string>
+    <string name="articles_subtitle">أتقن der و die و das بالألوان</string>
+    <string name="article_der_meaning">مذكر</string>
+    <string name="article_die_meaning">مؤنث</string>
+    <string name="article_das_meaning">محايد</string>
+    <string name="articles_prompt">ما الأداة الصحيحة لهذه الكلمة؟</string>
+    <string name="articles_accuracy">الدقة %1$d%%</string>
+    <string name="articles_tip_label">قاعدة سريعة:</string>
+    <string name="articles_correct">ممتاز! الأداة صحيحة</string>
+    <string name="articles_wrong">الصحيح هو %1$s</string>
+
+    <!-- Tests -->
+    <string name="tests_title">الاختبارات</string>
+    <string name="tests_subtitle">قس مستواك واحصل على النجوم</string>
+    <string name="test_illustrated_title">اختبار الكلمات المصوّرة</string>
+    <string name="test_illustrated_desc">الـ 6 كلمات الأساسية بالصور والجمع والأدوات</string>
+    <string name="test_articles_title">تحدي أدوات التعريف</string>
+    <string name="test_articles_desc">8 أسئلة مركّزة على der / die / das</string>
+    <string name="test_mixed_title">الاختبار الشامل A1</string>
+    <string name="test_mixed_desc">12 سؤالاً متنوعاً في المعاني والأدوات والجمع</string>
+    <string name="test_reverse_title">اختبار الترجمة العكسية</string>
+    <string name="test_reverse_desc">اختر الكلمة الألمانية الصحيحة مع أداتها</string>
+    <string name="test_not_taken">لم يُختبر بعد</string>
+    <string name="test_best_label">الأفضل: %1$d/%2$d</string>
+    <string name="test_exit_title">مغادرة الاختبار؟</string>
+    <string name="test_exit_body">سيتم فقدان إجاباتك الحالية في هذه الجولة.</string>
+    <string name="test_submit_next">السؤال التالي</string>
+    <string name="test_finish">عرض النتيجة</string>
+    <string name="test_result_review">مراجعة الإجابات</string>
+    <string name="test_back_dashboard">العودة للاختبارات</string>
+
+    <!-- List -->
+    <string name="list_title">قائمة المفردات</string>
+    <string name="list_subtitle">قاموسك الألماني المصوّر</string>
+    <string name="list_search_hint">ابحث بالألماني أو العربي…</string>
+    <string name="list_filter_all">الكل</string>
+    <string name="list_filter_illustrated">المصوّرة</string>
+    <string name="list_filter_mastered">المحفوظة</string>
+    <string name="list_reset_progress">إعادة ضبط التقدم</string>
+    <string name="list_reset_title">إعادة ضبط كل التقدم؟</string>
+    <string name="list_reset_body">سيتم مسح الكلمات المحفوظة وأفضل نتائج الكويز والاختبارات.</string>
+    <string name="list_empty_title">لا توجد نتائج مطابقة</string>
+    <string name="list_empty_body">جرّب البحث بكلمة مختلفة أو تغيير الفلتر الحالي.</string>
+    <string name="list_word_tip_title">تلميح نحوي</string>
+    <string name="list_phonetic_label">النطق:</string>
+</resources>

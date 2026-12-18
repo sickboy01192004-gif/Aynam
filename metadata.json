@@ -1,0 +1,6 @@
+{
+  "name": "محمود ألماني",
+  "description": "تعلّم مفردات الألمانية وأدوات التعريف der و die و das ببطاقات مصوّرة واختبارات تفاعلية ونطق صوتي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
